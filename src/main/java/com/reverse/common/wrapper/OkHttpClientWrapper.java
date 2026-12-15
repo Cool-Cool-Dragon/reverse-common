@@ -1,4 +1,4 @@
-package com.reverse.common.client;
+package com.reverse.common.wrapper;
 
 import okhttp3.*;
 
